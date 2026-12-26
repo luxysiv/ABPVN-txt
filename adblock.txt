@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: 6GlsrE41xnRsz46nxsoHmw
+! Checksum: ALxmCBqDCdbRL1tIx0qMVA
 ! Title: My Custom Adblock List
-! Last Modified: 2026-12-25 04:53:59
+! Last Modified: 2026-12-26 04:51:40
 ! Expires: 4 days
-! Version: 202612250453
+! Version: 202612260451
 !
 ! BLOCK_RULES
 ||admicro.vn^
